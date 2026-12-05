@@ -41,8 +41,6 @@ Select the top face of the middle portion and start a new sketch. At its centre,
 ### STEP-7:
 Start a new sketch on the hub's upper face. Draw a Ø48 mm circle and extrude it with the Cut operation to a depth of 20 mm. Then sketch a Ø20 mm circle at the centre and apply Cut.
 
-<img width="615" height="836" alt="Screenshot 2026-12-05 214426" src="https://github.com/user-attachments/assets/8811996b-d21b-466e-aace-cac7e170644e" />
-
 
 ## STEP-8:
 Check all measurements (100 mm, 76 mm, 120 mm total length, 90 mm total width, the Ø60, Ø48, Ø20, Ø12 and Ø10 mm holes, and the 65 mm height), then save the model.
@@ -54,9 +52,9 @@ Check all measurements (100 mm, 76 mm, 120 mm total length, 90 mm total width, t
 
 ## OUTPUT
 
-<img width="877" height="623" alt="Screenshot 2026-12-05 214727" src="https://github.com/user-attachments/assets/deb77e06-97a2-4784-9074-641c1352708f" />
-
 <img width="697" height="588" alt="Screenshot 2026-12-05 214409" src="https://github.com/user-attachments/assets/6ad9ecc8-3279-4b18-bdb0-fcbfa002c54a" />
+
+<img width="877" height="623" alt="Screenshot 2026-12-05 214727" src="https://github.com/user-attachments/assets/deb77e06-97a2-4784-9074-641c1352708f" />
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
