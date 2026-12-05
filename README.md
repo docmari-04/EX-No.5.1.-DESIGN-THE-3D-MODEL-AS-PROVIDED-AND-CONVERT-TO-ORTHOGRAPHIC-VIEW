@@ -32,8 +32,8 @@ Begin a new sketch on the upper face. Draw the horizontal diamond￾shaped outli
 Create a new sketch on the top surface and draw the vertical diamond profile in the same manner. Finish the sketch.
 Use Fillet to apply an R2 radius to the sharp edges and R10 where the top view indicates.
 
+<img width="901" height="692" alt="Screenshot 2026-12-05 214224" src="https://github.com/user-attachments/assets/caa28065-2d44-4cc4-9e7e-273665ffa3cb" />
 
-<img width="901" height="692" alt="Screenshot 2026-12-05 214224" src="https://github.com/user attachments/assets/88050fb5-b596-4056-a7a0-0bfc6e3ab307" />
 
 ## STEP-6:
 Select the top face of the middle portion and start a new sketch. At its centre, draw a circle of Ø60 mm, then click Finish Sketch.
